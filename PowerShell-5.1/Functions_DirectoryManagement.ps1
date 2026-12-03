@@ -143,8 +143,9 @@ function Find-LdapObjects {
         Ldap connection object. Connection to operate on.
     
     .EXAMPLE
-    
-    .EXAMPLE
+        Find all user objects.
+        
+        Find-LdapObjects -Connection $Connection -baseDN "OU=USER,OU=EXAMPLE,DC=EXAMPLE,DC=NET" -Filter "(&(objectCategory=person)(objectClass=user))"
     
     .OUTPUTS
         System.DirectoryServices.Protocols.LdapConnection
